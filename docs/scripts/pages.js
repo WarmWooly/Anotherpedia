@@ -3902,6 +3902,12 @@ Following the [[American Indian Wars]], Congress became worried at the poor stat
     date: "2025-10-10",
     creator: "Warm_Wooly",
   },
+  "deception": {
+    name: "Deception",
+    content: `<<img(src=cdn/deceit.jpg(cap=Despite being labeled "Holiday Exclusive", this [[product|product (business)]] is available year-round, as seen on the right.img>>{{bDeception}} is the [[act|action]] of attempting to pass off a [[lie]] as [[truth]] to an individual or group, generally for [[personal gain]]. Deceit includes [[visual|sight]] ([[obfuscation]], [[mimicry]], [[camouflage]]) and [[knowledge]]-based ([[disinformation]], [[fake news]]) changes to available [[information]].`,
+    date: "2026-11-30",
+    creator: "Warm_Wooly",
+  },
   "decimal (number system)": {
     name: "Decimal (number system)",
     content: `<<shortNumber system from 0 to 9short>><<img(src=cdn/decimal.png(cap=All the numbers in decimal.(brightImgimg>>{{bDecimal}} is a system of representing [[numbers|Number]] in base [[10]], where each digit can have a value up to 9. The numbers for the system are [[0]], [[1]], [[2]], [[3]], [[4]], [[5]], [[6]], [[7]], [[8]], and [[9]]. It is used worldwide for representing numbers.`,
@@ -15023,7 +15029,7 @@ This is a [[gallery]] of images of Inverterate's [[flow worm|flow worms (fiction
   },
   "trickery": {
     name: "Trickery",
-    content: `<<shortAct of deceit or misdirectionshort>>{{tFor other terms relating to trickery, see [[trickery (disambiguation)]].}}&sp<<img(src=cdn/trickery.gif(cap=[[Magic tricks|magic trick]] fall under a [[playful|play]] form of trickery.img>>{{bTrickery}} is the [[act|action]] of [[deceit]], [[misdirection]], or [[illusion]], generally for the [[political|political gain]] or [[financial gain]] of the person performing the act. Someone who does trickery is often known as a [[trickster]]. Trickery relies on [[cunning]], [[sleight of hand]], and [[cheating]] while acting [[genuine]].`,
+    content: `<<shortAct of deceit or misdirectionshort>>{{tFor other terms relating to trickery, see [[trickery (disambiguation)]].}}&sp<<img(src=cdn/trickery.gif(cap=[[Magic tricks|magic trick]] fall under a [[playful|play]] form of trickery.img>>{{bTrickery}} is the [[act|action]] of [[deceit|deception]], [[misdirection]], or [[illusion]], generally for the [[political|political gain]] or [[financial gain]] of the person performing the act. Someone who does trickery is often known as a [[trickster]]. Trickery relies on [[cunning]], [[sleight of hand]], and [[cheating]] while acting [[genuine]].`,
     date: "2026-10-07",
     creator: "Warm_Wooly",
   },
@@ -16706,6 +16712,8 @@ const REDIRECTSTORAGE = {
   "dead": {name: "Dead", redirect: "Death"},
   "deagle (scp: devolved revamp)": {name: "Deagle ({{iSCP: Devolved Revamp}})", redirect: "Desert Eagle XIX ({{iSCP: Devolved Revamp}})"},
   "debatable article": {name: "Debatable article", redirect: "Debatable page"},
+  "deceit": {name: "Deceit", redirect: "Deception"},
+  "deciet": {name: "Deciet", redirect: "Deception"},
   "decorative body pillow": {name: "Decorative body pillow", redirect: "Long pillow"},
   "dejavi (7þ)": {name: "Dejavi (7Þ)", redirect: "Dejavi (7thorn)"},
   "discard (balatro)": {name: "Discard ({{iBalatro}})", redirect: "Discarding ({{iBalatro}})"},
