@@ -1715,6 +1715,16 @@ function wikifyText(text) {
       var fileFull = fileList[file].split("vid>>")
       var finalFile = fileFull[0].split("(src=")
       var caption = finalFile[1].split("(cap=")
+      var classes = ""
+      if (caption[1].includes("(galVid")) {
+        classes += " galleryImage"
+        caption[1] = caption[1].replace("(galVid", "")
+      }
+      if (caption[1].includes("(leftVid")) {
+        classes += " leftImage"
+        caption[1] = caption[1].replace("(leftVid", "")
+      }
+
       if (caption[1] != "") {
         var capText = caption[1]
         caption[1] = '<p class="imageText">' + caption[1] + '</p>'
@@ -1727,7 +1737,7 @@ function wikifyText(text) {
       if (localStorage.getItem("toggleImage") == "disabled") { // Hide videos if disabled
         finalFile = fileFull[1]
       } else {
-        finalFile = '<div class="image"><video controls><source src="' + caption[0] + '">Your browser does not support HTML videos.</video>' + caption[1] + '</div>' + fileFull[1] 
+        finalFile = '<div class="image' + classes + '"><video controls><source src="' + caption[0] + '">Your browser does not support HTML videos.</video>' + caption[1] + '</div>' + fileFull[1] 
       }
       
       completeText += finalFile
