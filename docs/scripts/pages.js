@@ -1,5 +1,5 @@
 // Warm_Wooly
-// 11/28/26 v1.835
+// 11/29/26 v1.836
 
 // Stores page data
 const PAGESTORAGE = {
@@ -343,6 +343,12 @@ const PAGESTORAGE = {
     name: "47",
     content: `<<shortNatural number between 46 and 48short>><<img(src=cdn/47.png(cap=The [[number]] 47.img>>{{b47}}, spoken as {{bforty-seven}} or {{bfourty-seven}}, is a [[natural number]] following [[46]] and preceding [[48]]. 47 can be [[divided|division]] by [[1]] and 47, making it the 15th [[prime number]].`,
     date: "2024-10-02",
+    creator: "Warm_Wooly",
+  },
+  "5": {
+    name: "5",
+    content: `<<shortNatural number between 4 and 6short>>{{tFor other terms relating to 5 or five, see [[5 (disambiguation)]].}}&sp<<img(src=cdn/5.jpg(cap=The [[number]] 5.(brightImgimg>>{{b5}} (spelled {{bfive}}) is an [[odd|odd (math)]], [[prime|prime number]] [[natural number]] following [[4]] and preceding [[6]]. 5 is only [[divisible|division]] by [[1]] and itself.`,
+    date: "2026-11-29",
     creator: "Warm_Wooly",
   },
   "5 (balatro)": {
@@ -16771,6 +16777,7 @@ const REDIRECTSTORAGE = {
   "finizen (pokemon)": {name: "Finizen ({{iPokémon}})", redirect: "Finizen"},
   "fire resistant item (minecraft)": {name: "Fire resistant item ({{iMinecraft}})", redirect: "Fire-resistant item ({{iMinecraft}})"},
   "firefightdex": {name: "firefightdex", redirect: "Fire/Fight Dex"},
+  "five": {name: "Five", redirect: "5"},
   "flaaffy (pokemon)": {name: "Flaaffy ({{iPokémon}})", redirect: "Flaaffy"},
   "flan (coinage)": {name: "Flan (coinage)", redirect: "Planchet"},
   "flow worm (bits & bops)": {name: "Flow worm ({{iBits & Bops}})", redirect: "Flow worms (fictional species)"},
