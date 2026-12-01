@@ -1489,7 +1489,7 @@ const PAGESTORAGE = {
   },
   "before gta vi": {
     name: "Before {{iGTA VI}}",
-    content: `<<img(src=cdn/before gta vi.jpg(cap=A [[meme|internet meme]] of getting the [[trailer|Grand Theft Auto VI: An Extended Look]] for {{iGTA VI}} before {{iGTA VI}}.img>><<shortMeme format and phrase related to GTA VIshort>>{{bBefore {{iGTA VI}}}}, or more fully, "{{bWe got {{iX}} before {{iGTA VI}}}}", was a [[meme format]] and [[phrase]] based on the [[long development|development of Grand Theft Auto VI]] of {{i[[Grand Theft Auto VI]]}}, with large or unlikely [[events|event]] happening before its release on November 19, 2026. It would be especially popular on [[social media]] from 2023 onward as [[delays|delay]] for the widely anticipated release kept happening. The format would be changed nearing the release, talking about its [[retirement|meme death]], as after its release nothing can happen before {{iGTA VI}}. On release day, jokes to revitalize the phrase, such as "We got {{iGTA VI}} before {{iX}}", were made.`,
+    content: `<<shortMeme format and phrase related to {{iGTA VI}}short>><<img(src=cdn/before gta vi.jpg(cap=A [[meme|internet meme]] of getting the [[trailer|Grand Theft Auto VI: An Extended Look]] for {{iGTA VI}} before {{iGTA VI}}.img>>{{bBefore {{iGTA VI}}}}, or more fully, "{{bWe got {{iX}} before {{iGTA VI}}}}", was a [[meme format]] and [[phrase]] based on the [[long development|development of Grand Theft Auto VI]] of {{i[[Grand Theft Auto VI]]}}, with large or unlikely [[events|event]] happening before its release on November 19, 2026. It would be especially popular on [[social media]] from 2023 onward as [[delays|delay]] for the widely anticipated release kept happening. The format would be changed nearing the release, talking about its [[retirement|meme death]], as after its release nothing can happen before {{iGTA VI}}. On release day, jokes to revitalize the phrase, such as "We got {{iGTA VI}} before {{iX}}", were made.`,
     date: "2026-11-19",
     creator: "Warm_Wooly",
   },
@@ -16591,6 +16591,8 @@ const REDIRECTSTORAGE = {
   "bar graph": {name: "Bar graph", redirect: "Bar chart"},
   "battery insulator tab": {name: "Battery insulator tab", redirect: "Battery tab"},
   "battery pull tab": {name: "Battery pull tab", redirect: "Battery tab"},
+  "before grand theft auto 6": {name: "Before {{iGrand Theft Auto 6}}", redirect: "Before {{iGTA VI}}"},
+  "before grand theft auto vi": {name: "Before {{iGrand Theft Auto VI}}", redirect: "Before {{iGTA VI}}"},
   "before gta 6": {name: "Before {{iGTA 6}}", redirect: "Before {{iGTA VI}}"},
   "benson timer": {name: "Benson timer", redirect: "Benson countdown"},
   "beverage": {name: "Beverage", redirect: "Drink"},
