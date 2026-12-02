@@ -1697,6 +1697,12 @@ const PAGESTORAGE = {
     date: "2026-09-21",
     creator: "Warm_Wooly",
   },
+  "bits & bops reanimated": {
+    name: "Bits & Bops Reanimated",
+    content: `<<short{{iBits & Bops}} reanimated collabshort>><<img(src=cdn/bits & bops reanimated.jpg(cap=The [[pfp|profile picture]] of the channel.img>>{{bBits & Bops Reanimated}} is a [[reanimated collaboration]] for the [[rhythm game]] {{i[[Bits & Bops]]}}. It has a dedicated [[YouTube channel]] to post reanimated works.<<ref(content=link|https://www.youtube.com/@BitsBopsReanimated(text=refCountref>> The project has reanimated two [[mixtapes|mixtapes (Bits & Bops)]] <<asofDecember 2026>>.<<hrReanimated workshr>>The following are the levels that have been reanimated (ordered oldest to newest):<<table{{bLevel}}|{{bDate}}|{{bSource}}||[[Final Mixtape|Final Mixtape (Bits & Bops)]]|April 10, 2026|<<link(src=https://youtu.be/0Of3RIFHMAE(text=YouTubelink>>||[[Ocean Mixtape|Ocean Mixtape (Bits & Bops)]]|November 27, 2026|<<link(src=https://youtu.be/SKeDiBLnQ8U(text=YouTubelink>>table>>`,
+    date: "2026-12-02",
+    creator: "Warm_Wooly",
+  },
   "bits and bobs": {
     name: "Bits and bobs",
     content: `<<shortBritish slang for a loose collectionshort>>{{tFor the [[television program]], see [[{{aiBits & Bobs}}]].}}&sp<<img(src=cdn/bits and bobs.jpg(cap=A bunch of bits and bobs.<<ref(content=link|https://www.reddit.com/r/CoolCollections/comments/cg5dfc/random_assortment_of_things_from_my_miniature/(text=refCountref>>img>>{{bBits and bobs}} or {{bbits n' bobs}} is a [[British|British English]] [[idiom]] for a small [[assortment]] or [[collection]] of various items or minor [[tasks|task]]. It is most often used [[informally|informal speech]] when describing a loose collection with [[miscellaneous]] contents.`,
