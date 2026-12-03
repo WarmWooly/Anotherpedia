@@ -12169,7 +12169,7 @@ This is a [[gallery]] of images of Inverterate's [[flow worm|flow worms (fiction
   },
   "riqs & mods": {
     name: "Riqs & Mods",
-    content: `<<short{{iBits & Bops}} custom mixtape toolshort>><<img(src=cdn/riqs & mods.png(cap=The logo on the site.img>>{{bRiqs & Mods}} is a {{i[[Bits & Bops]]}} [[website]] (<<link(src=https://riqs.kabir.au/(text=riqs.kabir.aulink>>) with a companion [[mod|Bits & Bops modding]], {{b{{iRiqsMenu}}}}, created by [[Kabir Acharya]] that allows users to browse, upload, and download [[custom mixtape|custom mixtapes (Bits & Bops)]]. The mod can be downloaded on its website, being a plugin for [[BepInEx]].<<ref(content=link|https://github.com/KabirAcharya/RiqMenu(text=refCountref>>`,
+    content: `<<short{{iBits & Bops}} custom mixtape toolshort>><<img(src=cdn/riqs & mods.png(cap=The logo on the site.img>>{{bRiqs & Mods}} is a {{i[[Bits & Bops]]}} [[website]] (<<link(src=https://riqs.kabir.au/(text=riqs.kabir.aulink>>) with a companion [[mod|Bits & Bops modding]], {{b{{iRiqsMenu}}}}. Created by [[Kabir Acharya]], it allows users to browse, upload, and download [[custom mixtapes|custom mixtapes (Bits & Bops)]]. The mod can be downloaded on its website, being a plugin for [[BepInEx]].<<ref(content=link|https://github.com/KabirAcharya/RiqMenu(text=refCountref>>`,
     date: "2026-08-12",
     creator: "Warm_Wooly",
   },
