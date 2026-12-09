@@ -7751,9 +7751,15 @@ This is a [[gallery]] of images of Inverterate's [[flow worm|flow worms (fiction
     date: "2023-10-19",
     creator: "Warm_Wooly",
   },
+  "jason duval happy": {
+    name: "Jason Duval happy",
+    content: `<<short{{iGTA VI}} internet memeshort>><<img(src=cdn/jason duval happy.png(cap=Jason Duval being happy.img>>{{bJason Duval happy}} refers to a [[meme|internet meme]] of the {{i[[GTA VI|Grand Theft Auto VI]]}} [[protagonist]] [[Jason Duval]] edited to be [[smiling|smile]] in his character [[portrait]], with the corresponding [[emoji]] also changed. Normally, the emoji under the portrait represents the criminal profile of that character, which changes based on positive or negative actions done around the world. The meme takes the normally [[stoic]] Jason and has him give a goofy smile with a corresponding emoji. <<img(src=cdn/jason duval happy variations.png(cap=Variations on the meme.(leftImgimg>>The most common [[variation|meme variation]] also gives Jason a [[propeller hat]] to accentuate the goofiness. Other meme variations changes the [[expression|facial expression]] Jason gives with a different corresponding emoji.`,
+    date: "2026-12-09",
+    creator: "Warm_Wooly",
+  },
   "jason duval method of conversation": {
     name: "Jason Duval method of conversation",
-    content: `<<img(src=cdn/jason duval method.jpg(cap=The Jason Duval method of conversation.<<ref(content=link|https://x.com/milktst/status/2125649302584484211(text=refCountref>>img>>The {{bJason Duval method of conversation}} (or simply the {{bJason Duval method}}) is a [[meme|internet meme]] based on the [[idiolect]] (speaking pattern) of [[Jason Duval]], one of the two [[protagonists|protagonist]] of {{i[[Grand Theft Auto VI]]}}. Within the game, his [[dialogue]] tends to be short, notably using single-[[word]] [[phrases|phrase]] such as "yeah", "sure", and "ok". This is additionally acknowledged in-game, with his [[girlfriend]] [[Lucia|Lucia Caminos]] commenting on how [[nonchalant]] Jason is.`,
+    content: `<<short{{iGTA VI}} idiolect internet memeshort>><<img(src=cdn/jason duval method.jpg(cap=The Jason Duval method of conversation.<<ref(content=link|https://x.com/milktst/status/2125649302584484211(text=refCountref>>img>>The {{bJason Duval method of conversation}} (or simply the {{bJason Duval method}}) is a [[meme|internet meme]] based on the [[idiolect]] (speaking pattern) of [[Jason Duval]], one of the two [[protagonists|protagonist]] of {{i[[Grand Theft Auto VI]]}}. Within the game, his [[dialogue]] tends to be short, notably using single-[[word]] [[phrases|phrase]] such as "yeah", "sure", and "ok". This is additionally acknowledged in-game, with his [[girlfriend]] [[Lucia|Lucia Caminos]] commenting on how [[nonchalant]] Jason is.`,
     date: "2026-12-09",
     creator: "Warm_Wooly",
   },
@@ -9128,7 +9134,7 @@ This is a [[gallery]] of images of Inverterate's [[flow worm|flow worms (fiction
   },
   "meme variation": {
     name: "Meme variation",
-    content: `<<img(src=cdn/the flow worms method of conversation.png(cap=A variation on the [[Jason Duval method of conversation]] using a [[flow worm|flow worms (fictional species)]].img>>A {{bmeme variation}} is a [[variation]] done on a [[meme|internet meme]], often changing the [[context]] of the meme. Variations can be as simple as changing the [[text]] on the meme or replacing the [[topic]] (such as the [[characters|character]] or [[scenario]]) it depicts. Meme variations commonly originate from [[meme templates|meme template]], in which a meme is set up in an easily editable form to apply the meme to any topic the [[creator|meme creation]] desires. Meme variations may also be done through editing the original meme or fully changing the medium (such as a [[trace over meme]]).`,
+    content: `<<shortTopic variation on an internet memeshort>><<img(src=cdn/the flow worms method of conversation.png(cap=A variation on the [[Jason Duval method of conversation]] using a [[flow worm|flow worms (fictional species)]].img>>A {{bmeme variation}} is a [[variation]] done on a [[meme|internet meme]], often changing the [[context]] of the meme. Variations can be as simple as changing the [[text]] on the meme or replacing the [[topic]] (such as the [[characters|character]] or [[scenario]]) it depicts. Meme variations commonly originate from [[meme templates|meme template]], in which a meme is set up in an easily editable form to apply the meme to any topic the [[creator|meme creation]] desires. Meme variations may also be done through editing the original meme or fully changing the medium (such as a [[trace over meme]]).`,
     date: "2026-12-09",
     creator: "Warm_Wooly",
   },
