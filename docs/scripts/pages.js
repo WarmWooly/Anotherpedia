@@ -7339,7 +7339,7 @@ This is a [[gallery]] of images of Inverterate's [[flow worm|flow worms (fiction
   },
   "internet meme": {
     name: "Internet meme",
-    content: `<<shortHumorous media spread digitallyshort>>{{tFor the [[unit]] of [[culture]], see [[meme]].}}&sp<<img(src=cdn/internet meme.jpg(cap=A [[top text bottom text]] meme about being [[broke]].img>>An {{binternet meme}} is a form of [[media]], typically an [[image]] or [[video]], that is [[spread|spread of information]] on the [[internet]]. Some common methods include [[chatrooms|chatroom]] and [[messaging apps|messaging application]].`,
+    content: `<<shortHumorous media spread digitallyshort>>{{tFor the [[unit]] of [[culture]], see [[meme]].}}&sp<<img(src=cdn/internet meme.jpg(cap=A [[top text bottom text]] meme about being [[broke]].img>>An {{binternet meme}} is a form of [[media]], typically an [[image]] or [[video]], that is [[spread|spread of information]] on the [[internet]]. Some common methods include [[chatrooms|chatroom]] and [[messaging apps|messaging application]]. Memes tend to be [[comedic|comedy]], discussing an aspect of [[culture]] (such as [[shows|television show]], [[movies|film]], [[games|video game]], [[holidays|holiday]], or other [[events|event]]) in an easily-sharable medium.`,
     date: "2023-11-10",
     creator: "Warm_Wooly",
   },
@@ -7749,6 +7749,12 @@ This is a [[gallery]] of images of Inverterate's [[flow worm|flow worms (fiction
     name: "January 2013 Australian bus assault",
     content: `<<shortNews coverage about fruit-based attackshort>><<img(src=cdn/watermelon bus.jpeg(cap=The [[photo]] used in the first story about the incident.img>>On January 22, 2013, Raymond Jones [[assaulted|assault]] the [[Buslink]] [[driver|bus driver]] in [[Dawrin|Darwin, Northern Territory]], [[Northern Territory]], [[Australia]] using a [[watermelon]] and multiple [[punches|punch]]. The cause of the altercation was spurred by the driver asking Jones to pay his [[fare|bus fare]]. The event is known by the name of the first [[story|news story]] that broke about the incident by the {{i[[Australian Broadcasting Corporation]]}}, "{{bWatermelon used as weapon in bus assault}}".<<ref(content=link|http://web.archive.org/web/20221225125207/https://www.abc.net.au/news/2013-01-23/watermelon-used-as-weapon-in-bus-assault/4480406(text=refCountref>> Jones was 53 years old at the time, and was [[intoxicated|intoxication]] after drinking 700 [[mL|mililiter]] of [[Wild Turkey|Wild Turkey (bourbon)]].<<ref(content=link|https://www.vice.com/en/article/watermelon-attacks-rogue-cows-and-dog-sperm-thieves/(text=refCountref>> Allegedly, his children were on the bus during the incident.<<ref(content=link|https://arbroath.blogspot.com/2013/01/watermelon-used-as-weapon-in-bus-driver.html(text=refCountref>> Jones would plead [[guilty]] in [[court]] to [[aggravated assault]] and [[disorderly behavior]] for the incident.<<ref(content=link|https://www.9news.com.au/national/man-bashes-bus-driver-with-watermelon/fce516e2-0b60-4eaf-afb3-1b0b7b3831b6(text=refCountref>><<hrMemeshr>><<yt(src=https://www.youtube.com/embed/99MQwsgmiFQ(cap=A [[YouTube]] video of the meme.yt>>Due to the [[absurdity]] of the situation, [[memes|internet meme]] about the story were created in 2021 and onwards. The main video, created by [[Meh_here|Meh_here (YouTube)]], titled "watermelon used as weapon in bus assault meme- pvz meme", is a [[video]] that lasts 27 [[seconds|second]] with over 4.4k [[views|view (YouTube)]] <<asofFebruary 2026>>. The content of the video is the bus image from the original article with an overlay of the [[Melon-pult|Melon-pult (Plants vs. Zombies)]] from {{i[[Plants vs. Zombies]]}}, making fun of the scenario by hinting at the idea that Jones was acting like the plant.`,
     date: "2023-10-19",
+    creator: "Warm_Wooly",
+  },
+  "jason duval method of conversation": {
+    name: "Jason Duval method of conversation",
+    content: `<<img(src=cdn/jason duval method.jpg(cap=The Jason Duval method of conversation.<<ref(content=link|https://x.com/milktst/status/2125649302584484211(text=refCountref>>img>>The {{bJason Duval method of conversation}} (or simply the {{bJason Duval method}}) is a [[meme|internet meme]] based on the [[idiolect]] (speaking pattern) of [[Jason Duval]], one of the two [[protagonists|protagonist]] of {{i[[Grand Theft Auto VI]]}}. Within the game, his [[dialogue]] tends to be short, notably using single-[[word]] [[phrases|phrase]] such as "yeah", "sure", and "ok". This is additionally acknowledged in-game, with his [[girlfriend]] [[Lucia|Lucia Caminos]] commenting on how [[nonchalant]] Jason is.`,
+    date: "2026-12-09",
     creator: "Warm_Wooly",
   },
   "jeffrey c. riley": {
@@ -9118,6 +9124,12 @@ This is a [[gallery]] of images of Inverterate's [[flow worm|flow worms (fiction
     name: "Meme ({{iVoidpet Garden}})",
     content: `<<shortSocial user interaction within {{iVoidpet Garden}}short>><<img(src=cdn/voidpet garden meme.jpg(cap=A meme using a [[Trenchant|Vivid (Voidpet)]] [[Sad|Sad (Voidpet)]].img>>{{bMeme}} is an action that a user can partake in {{i[[Voidpet Garden]]}} where they create an [[image macro]] with a [[Voidpet|Voidpet (fictional species)]]. The message "Created with Voidpet" appears at the bottom of the created image. The action can be taken an unlimited number of times and can be immediately [[shared|image sharing]]. The top message can be edited or [[randomized|randomize]] to a preset message. The size of the image vertically increases based on the length of the [[message]].`,
     date: "2025-12-28",
+    creator: "Warm_Wooly",
+  },
+  "meme variation": {
+    name: "Meme variation",
+    content: `<<img(src=cdn/the flow worms method of conversation.png(cap=A variation on the [[Jason Duval method of conversation]] using a [[flow worm|flow worms (fictional species)]].img>>A {{bmeme variation}} is a [[variation]] done on a [[meme|internet meme]], often changing the [[context]] of the meme. Variations can be as simple as changing the [[text]] on the meme or replacing the [[topic]] (such as the [[characters|character]] or [[scenario]]) it depicts. Meme variations commonly originate from [[meme templates|meme template]], in which a meme is set up in an easily editable form to apply the meme to any topic the [[creator|meme creation]] desires. Meme variations may also be done through editing the original meme or fully changing the medium (such as a [[trace over meme]]).`,
+    date: "2026-12-09",
     creator: "Warm_Wooly",
   },
   "memesis": {
@@ -15006,7 +15018,7 @@ This is a [[gallery]] of images of Inverterate's [[flow worm|flow worms (fiction
   },
   "trace over meme": {
     name: "Trace over meme",
-    content: `<<shortMeme created by tracing overshort>><<img(src=cdn/no shrine on shrine island meme.png(cap=A trace over of "[[Thragg can't find Earth]]" of [[Link|Link (The Legend of Zelda: Tears of the Kingdom)]] seeing [[no shrine on Shrine Island]].img>>A {{btrace over meme}} is a type of [[meme|internet meme]] where some [[image]] is [[traced over|trace over]] to either exaggerate their features (most often seen in [[soyjaks|soyjak]]) or to replace the subject with a [[person]] or [[character]]. Trace over memes themselves may be a [[subgenre]] of meme or a way to create a [[meme variation]].`,
+    content: `<<shortMeme created by tracing overshort>><<img(src=cdn/no shrine on shrine island meme.png(cap=A trace over of "[[Thragg can't find Earth]]" of [[Link|Link (The Legend of Zelda: Tears of the Kingdom)]] seeing [[no shrine on Shrine Island]].img>>A {{btrace over meme}} is a type of [[meme|internet meme]] where some [[image]] is [[traced over|trace over]] to either exaggerate their features (most often seen in [[soyjaks|soyjak]]) or to replace the subject with another [[person]] or [[character]]. Trace over memes themselves may be a [[subgenre]] of meme or a way to create a [[meme variation]].`,
     date: "2026-04-23",
     creator: "Warm_Wooly",
   },
@@ -17012,6 +17024,7 @@ const REDIRECTSTORAGE = {
   "janet the jellyfish": {name: "Janet the Jellyfish", redirect: "Janet (Squishmallows)"},
   "japanese emperor butterfly": {name: "Japanese emperor butterfly", redirect: "{{iSasakia charonda}}"},
   "japanese emperor caterpillar": {name: "Japanese emperor caterpillar", redirect: "{{iSasakia charonda}}"},
+  "jason duval method": {name: "Jason Duval method", redirect: "Jason Duval method of conversation"},
   "java edition": {name: "{{iJava Edition}}", redirect: "{{iMinecraft: Java Edition}}"},
   "jet plane": {name: "Jet plane", redirect: "Jet aircraft"},
   "jetplane": {name: "Jetplane", redirect: "Jet aircraft"},
@@ -17438,6 +17451,8 @@ const REDIRECTSTORAGE = {
   "the glep ep (smiling friends)": {name: "The Glep Ep ({{iSmiling Friends}})", redirect: "The Glep Ep"},
   "the hierophant (v) (balatro)": {name: "The Hierophant (V) ({{iBalatro}})", redirect: "The Hierophant ({{iBalatro}})"},
   "the illegal alien christmas song": {name: "The Illegal Alien Christmas Song", redirect: "Illegals in My Yard"},
+  "the jason duval method": {name: "The Jason Duval method", redirect: "Jason Duval method of conversation"},
+  "the jason duval method of conversation": {name: "The Jason Duval method of conversation", redirect: "Jason Duval method of conversation"},
   "the moon (xviii) (balatro)": {name: "The Moon (XVIII) ({{iBalatro}})", redirect: "The Moon ({{iBalatro}})"},
   "the nonchalant elevator collab (60+ animators)": {name: "The Nonchalant Elevator Collab (60+ Animators)", redirect: "The Nonchalant Elevator Collab"},
   "the plauge doctor (scp: devolved revamp)": {name: "The Plague Doctor ({{iSCP: Devolved Revamp}})", redirect: "SCP-049 ({{iSCP: Devolved Revamp}})"},
