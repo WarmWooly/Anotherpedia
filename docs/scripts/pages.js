@@ -3911,7 +3911,7 @@ Following the [[American Indian Wars]], Congress became worried at the poor stat
   "dear p. donut": {
     name: "Dear P. Donut",
     content: `<<shortArtist and animatorshort>><<img(src=cdn/dear p donut.jpg(cap=Dear P. Donut's [[pfp|profile picture]].img>>{{bDear P. Donut}} (also known by {{bdearP_donut}})<<ref(content=link|https://comic.studio/u/dearP_donut(text=refCountref>> is a young [[artist]], [[animator]], and [[voice actor]] with [[autism]]. She is known for making a variety of weird [[content]], including "[[Random Things in Memeville]]" and "[[School Time!!]]", on [[YouTube]].<<ref(content=link|https://www.youtube.com/@dearP.donutillustrator(text=refCountref>> She also has a [[second channel]], {{bDonut's AnimationZ}}.<<ref(content=link|https://www.youtube.com/@donutsanimationzzz(text=refCountref>>`,
-    date: "2026-12-10",
+    date: "2026-12-9",
     creator: "dear P. donut illustrator,Warm_Wooly",
   },
   "death": {
