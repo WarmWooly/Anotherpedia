@@ -3910,7 +3910,7 @@ Following the [[American Indian Wars]], Congress became worried at the poor stat
   },
   "dear p. donut": {
     name: "Dear P. Donut",
-    content: `<<shortArtist and animatorshort>><<img(src=cdn/dear p donut.jpg(cap=Dear P. Donut's [[pfp|profile picture]].img>>{{bDear P. Donut}} (also known by {{bdeardonutillustrator}}<<ref(content=link|https://www.tumblr.com/deardonutillustrator(text=refCountref>> or {{bdearP_donut}}<<ref(content=link|https://comic.studio/u/dearP_donut(text=refCountref>>) is a young [[artist]], [[animator]], and [[voice actor]] with [[autism]]. She is known for making a variety of weird [[content]], including "[[Random Things in Memeville]]" and "[[School Time!!]]", on [[YouTube]].<<ref(content=link|https://www.youtube.com/@dearP.donutillustrator(text=refCountref>> She also has a [[second channel]], {{bDonut's AnimationZ}}.<<ref(content=link|https://www.youtube.com/@donutsanimationzzz(text=refCountref>>`,
+    content: `<<shortArtist and animatorshort>><<img(src=cdn/dear p donut.jpg(cap=Dear P. Donut's [[pfp|profile picture]].img>>{{bDear P. Donut}} (also known by {{bdearP_donut}})<<ref(content=link|https://comic.studio/u/dearP_donut(text=refCountref>> is a young [[artist]], [[animator]], and [[voice actor]] with [[autism]]. She is known for making a variety of weird [[content]], including "[[Random Things in Memeville]]" and "[[School Time!!]]", on [[YouTube]].<<ref(content=link|https://www.youtube.com/@dearP.donutillustrator(text=refCountref>> She also has a [[second channel]], {{bDonut's AnimationZ}}.<<ref(content=link|https://www.youtube.com/@donutsanimationzzz(text=refCountref>>`,
     date: "2026-12-10",
     creator: "dear P. donut illustrator,Warm_Wooly",
   },
@@ -16793,7 +16793,6 @@ const REDIRECTSTORAGE = {
   "dashing wanderer": {name: "Dashing Wanderer", redirect: "Ampharos ({{iPokémon Super Mystery Dungeon}})"},
   "dead": {name: "Dead", redirect: "Death"},
   "deagle (scp: devolved revamp)": {name: "Deagle ({{iSCP: Devolved Revamp}})", redirect: "Desert Eagle XIX ({{iSCP: Devolved Revamp}})"},
-  "deardonutillustrator": {name: "deardonutillustrator", redirect: "Dear P. Donut"},
   "dearp_donut": {name: "dearP_donut", redirect: "Dear P. Donut"},
   "debatable article": {name: "Debatable article", redirect: "Debatable page"},
   "deceit": {name: "Deceit", redirect: "Deception"},
