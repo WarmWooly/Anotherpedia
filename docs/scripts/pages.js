@@ -1,7 +1,7 @@
 // Warm_Wooly
 // 12/9/26 v1.844
 
-// Stores page data
+// Stores page dataa
 const PAGESTORAGE = {
   "0": {
     name: "0",
