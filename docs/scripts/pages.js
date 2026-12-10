@@ -1,7 +1,7 @@
 // Warm_Wooly
-// 12/9/26 v1.844
+// 12/10/26 v1.845
 
-// Stores page dataa
+// Stores page data
 const PAGESTORAGE = {
   "0": {
     name: "0",
@@ -13536,7 +13536,7 @@ This is a [[gallery]] of images of [[Inverterate]]'s [[flow worm|flow worms (fic
   },
   "speed settings (bits & bops)": {
     name: "Speed settings ({{iBits & Bops}})",
-    content: `<<shortDifficulty slider in {{iBits & Bops}}short>><<img(src=cdn/speed settings b&b.png(cap=The speed settings on the record player.img>>The {{bspeed settings}} are a [[difficulty modifier]] to [[minigames|minigames (Bits & Bops)]] and [[mixtapes|mixtapes (Bits & Bops)]] in {{i[[Bits & Bops]]}}. While [[records|records (Bits & Bops)]] can be played at different speeds as soon as they are obtained, speed settings are only enabled after completing the [[Final Mixtape|Final Mixtape (Bits & Bops)]], in which [[Bit|Bit (Bits & Bops)]] comments that [[Bop|Bop (Bits & Bops)]] has noticed that the record player is affecting the minigames.&pThe speed settings are measured in [[RPM]] (how many rotations the record makes in a minute). The following are the speed settings and their difference from the base speed (33):<<table{{bRPM}}|{{bSpeed}}||16|48.5%||33|100%||45|136%||78|236%table>>&spRecords for minigames and mixtapes are only unlocked after getting an Amazing or better. To select a speed setting, the record for the minigame/mixtape must be playing in the record player at the correct speed. After beating a minigame/mixtape, the record player will be reset. Getting a new rating with a different speed setting will only appear when that speed is in effect, and it is not displayed at game completion in the [[save file|save files (Bits & Bops)]].&p[[Custom mixtapes|custom mixtapes (Bits & Bops)]] also have a speed selector under "Modifiers" in 10% increments, from 10% to 1000%.`,
+    content: `<<shortDifficulty slider in {{iBits & Bops}}short>><<img(src=cdn/speed settings b&b.png(cap=The speed settings on the record player.img>>The {{bspeed settings}} are a [[difficulty modifier]] to [[minigames|minigames (Bits & Bops)]] and [[mixtapes|mixtapes (Bits & Bops)]] in {{i[[Bits & Bops]]}}. While [[records|records (Bits & Bops)]] can be played at different speeds as soon as they are obtained, speed settings are only enabled after completing the [[Final Mixtape|Final Mixtape (Bits & Bops)]], in which [[Bit|Bit (Bits & Bops)]] comments that [[Bop|Bop (Bits & Bops)]] has noticed that the record player is affecting the minigames.&pThe speed settings are measured in [[RPM]] (how many rotations the record makes in a minute). The numbers listed on the player are partially inaccurate, with RPM 16 actually being 16 + 2/3 (or 16.6...) and RPM 33 actually being 33 + 1/3 (or 33.3...). The following are the speed settings and their difference from the base speed (33):<<table{{bRPM}}|{{bActual}}|{{bSpeed}}||16|16 + 2/3|50%||33|33 + 1/3|100%||45|45|135%||78|78|234%table>>&spRecords for minigames and mixtapes are only unlocked after getting an Amazing or better. To select a speed setting, the record for the minigame/mixtape must be playing in the record player at the correct speed. After beating a minigame/mixtape, the record player will be reset. Getting a new rating with a different speed setting will only appear when that speed is in effect, and it is not displayed at game completion in the [[save file|save files (Bits & Bops)]].&p[[Custom mixtapes|custom mixtapes (Bits & Bops)]] also have a speed selector under "Modifiers" in 10% increments, from 10% to 1000%.`,
     date: "2026-08-21",
     creator: "Warm_Wooly",
   },
