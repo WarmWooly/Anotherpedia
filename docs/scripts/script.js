@@ -1,5 +1,5 @@
 // Warm_Wooly
-// 11/23/26 v1.301
+// 12/14/26 v1.302
 // Get constant variables from pages.js
 const PAGE = PAGESTORAGE
 const REDIRECT = REDIRECTSTORAGE
@@ -209,7 +209,7 @@ if (ANNO_PAGES.includes(URL_ID)) {
 
 // Define unwanted terms and recent pages to hide (unsafe)
 const UNWANTED_TERMS = ["gallery of", "(disambiguation)"];
-const RECENT_HIDDEN_PAGES = []
+const RECENT_HIDDEN_PAGES = ["jellybean (muzzzzz)"]
 
 // Function to remove content markers from page content
 function removeContentMarkers(content, marker) {
