@@ -3778,7 +3778,7 @@ Following the [[American Indian Wars]], Congress became worried at the poor stat
   },
   "custom mixtapes (bits & bops)": {
     name: "Custom mixtapes ({{iBits & Bops}})",
-    content: `<<shortUser-generated levels in {{iBits & Bops}}short>><<img(src=cdn/custom mixtapes b&b.png(cap=Some custom mixtapes.img>>{{bCustom mixtapes}} are [[user-generated levels|user-generated level]] in {{i[[Bits & Bops]]}}, where players create levels similar to [[mixtapes|mixtapes (Bits & Bops)]] in the base game using one or more [[minigames|minigames (Bits & Bops)]]. Custom mixtapes are made in the [[custom mixtape editor|custom mixtape editor (Bits & Bops)]]. They can be downloaded from [[Steam|Steam (service)]] or manually imported as {{code.bop}} files.`,
+    content: `<<shortUser-generated levels in {{iBits & Bops}}short>><<img(src=cdn/custom mixtapes b&b.png(cap=Some custom mixtapes.img>>{{bCustom mixtapes}} are [[user-generated levels|user-generated level]] in {{i[[Bits & Bops]]}}, where players create levels similar to [[mixtapes|mixtapes (Bits & Bops)]] in the base game using one or more [[minigames|minigames (Bits & Bops)]]. Custom mixtapes are made in the [[custom mixtape editor|custom mixtape editor (Bits & Bops)]]. They can be downloaded from [[Steam|Steam (service)]] or manually imported as {{code[[.bop|BOP file (Bits & Bops)]]}} files.`,
     date: "2026-08-09",
     creator: "Warm_Wooly",
   },
