@@ -1,5 +1,5 @@
 /* Warm_Wooly */
-/* 8/16/26 v1.79 */
+/* 12/16/26 v1.80 */
 
 /* All */
 * {
@@ -633,6 +633,7 @@ img, video, iframe {
 
 .noticeboxSmall {
   width: 40%;
+  margin-left: 5%;
 }
 
 .noticeboxFlare {
