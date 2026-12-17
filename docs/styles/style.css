@@ -631,9 +631,11 @@ img, video, iframe {
   margin: 2px 0px 10px 10%;
 }
 
-.noticeboxSmall {
-  width: 40%;
-  margin-left: 5%;
+@media (max-width: 500px) {
+  .noticeboxSmall {
+    width: 40%;
+    margin-left: 5%;
+  }
 }
 
 .noticeboxFlare {
