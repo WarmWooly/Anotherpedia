@@ -631,7 +631,7 @@ img, video, iframe {
   margin: 2px 0px 10px 10%;
 }
 
-@media (max-width: 500px) {
+@media (min-width: 500px) {
   .noticeboxSmall {
     width: 40%;
     margin-left: 5%;
