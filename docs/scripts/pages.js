@@ -648,7 +648,7 @@ const PAGESTORAGE = {
     date: "2025-11-15",
     creator: "Warm_Wooly",
   },
-  "aziki (altertbj)": {
+  "akizi (altertbj)": {
     name: "Akizi (AlterTBJ)",
     content: `<<short2026 possessive cloak OCshort>><<img(src=cdn/akizi altertbj.png(cap=Akizi.img>>{{bAkizi}} is a [[cloak]] [[OC|original character]] created by [[AlterTBJ]] and posted to their [[Toyhouse]] on December 15, 2026.<<ref(content=link|https://toyhou.se/43275838.akizi(text=refCountref>><<hrCharacter informationhr>><<img(src=cdn/akizi info altertbj.png(cap=Info about Akizi.(leftImgimg>>Akizi is a gray [[cotton]] cloak with a light red trim down the middle opening and a red [[linen]] scarf around their neck. The inside of the cloak is a dark gray. The [[hood]] has two triangular ear-like parts, with the left part folded back and the right part pointed out. They also have a floating white W-shaped mouth in their hood.&pAkizi can [[possess|spirit possession]] whoever wears them. They can also wrap around targets to possess them. Someone wearing Akizi can't take them off, and while wearing them, their body darkens, and their eyes and mouth glow white. Their [[alignment|alignment (Dungeons and Dragons)]] is primarily chaotic neutral and secondarily neutral evil. They have been shown to possess [[Blaze|Blaze (Inverterate)]].`,
     date: "2026-12-19",
