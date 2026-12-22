@@ -1159,7 +1159,7 @@ const PAGESTORAGE = {
   },
   "attic": {
     name: "Attic",
-    content: `{{b⭐ PAGE OF THE DAY! ⭐}}&sp<<shortRoom in house right below the roofshort>><<img(src=cdn/attic.png(cap=An attic used for storage.img>>An {{battic}} is a [[room]] directly under the [[roof]] of a [[house]] or [[building]]. Attics are most often used as a [[storage room]] in a home, especially with their [[awkward]] forms caused by the [[walls|wall]] following the angle of the roof. Attics are also used for [[insulation]], or with enough furnishing, as an additional living space (i.e. [[guest bedroom]], [[play room]], or [[man cave]]). [[Rafters|Rafter]] used to support the roof are often visible and contribute to the "attic aesthetic".`,
+    content: `<<shortRoom in house right below the roofshort>><<img(src=cdn/attic.png(cap=An attic used for storage.img>>An {{battic}} is a [[room]] directly under the [[roof]] of a [[house]] or [[building]]. Attics are most often used as a [[storage room]] in a home, especially with their [[awkward]] forms caused by the [[walls|wall]] following the angle of the roof. Attics are also used for [[insulation]], or with enough furnishing, as an additional living space (i.e. [[guest bedroom]], [[play room]], or [[man cave]]). [[Rafters|Rafter]] used to support the roof are often visible and contribute to the "attic aesthetic".`,
     date: "2024-11-23",
     creator: "Warm_Wooly",
   },
