@@ -1,5 +1,5 @@
 <!-- Warm_Wooly -->
-<!-- 9/29/26 v1.71 -->
+<!-- 12/22/26 v1.72 -->
 
 <!-- HTML -->
 <!DOCTYPE html>
@@ -318,7 +318,7 @@
     <button class="showMedium headerButton editPageButton" onclick="editPage()" oncontextmenu="editPage()">✏️</button>
     <button class="showMedium headerButton" onclick="change('Same', false, randomPage())" oncontextmenu="change('New', false, randomPage())">🎲</button>
     <button class="showMedium headerButton" onclick="document.getElementById('Sidebar').classList.toggle('hiddenSidebar');" oncontextmenu="change('New', false, randomPage())">📄</button>
-    <button class="enableSearchButton hidden" id="enableSearch" onclick="mobileSearch(true, 'button_open')">🔎</button>
+    <button class="enableSearchButton hidden" id="enableSearch" onclick="document.getElementById('Sidebar').classList.add('hiddenSidebar'); mobileSearch(true, 'button_open')">🔎</button>
     <button class="disableSearchButton hidden" onclick="mobileSearch(false, 'button_close')">❌</button>
     <div class="searchContainer">
       <input type="text" id="SearchBar" placeholder="Search" autocomplete="off">

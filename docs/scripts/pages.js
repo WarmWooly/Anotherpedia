@@ -12063,6 +12063,18 @@ This is a [[gallery]] of images of [[Inverterate]]'s [[flow worm|flow worms (fic
     date: "2023-08-31",
     creator: "Warm_Wooly",
   },
+  "reason (reason and rhyme)": {
+    name: "Reason ({{iReason and Rhyme}})",
+    content: `<<shortBlue bird player charactershort>><<img(src=cdn/reason rar.png(cap=Reason.(brightImgimg>>{{bReason}} is an [[ostrich]]-like [[player character]] in {{i[[Reason and Rhyme]]}} who works alongside [[Rhyme|Rhyme (Reason and Rhyme)]] to solve [[puzzles|puzzle]].<<hrAppearancehr>><<img(src=cdn/reason model rar.png(cap=Reason's in-game model.(leftImgimg>>Reason has a spherical blue body with a long black neck to their blue/black head.<<note(content=While depictions of Reason give them a blue head, the in-game model uses a black head.(text=noteCountnote>> They have a pair of large eyes with yellow eyebrows, a two-lobed yellow [[comb|comb (anatomy)]], and a large orange beak. Reason has a pair of small blue wings and two-toed orange feet, alongside a two-lobed yellow [[tail feather]].`,
+    date: "2026-12-22",
+    creator: "Warm_Wooly",
+  },
+  "reason and rhyme": {
+    name: "{{iReason and Rhyme}}",
+    content: `<<short2026 co-op puzzle game by Toyful Gamesshort>><<img(src=cdn/reason and rhyme logo.png(cap=The logo for {{iReason and Rhyme}}.img>>{{b{{iReason and Rhyme}}}} (stylized as {{b{{iReason & Rhyme}}}}) is an [[indie|indie game]] [[co-op|cooperative video game]] [[puzzle|puzzle video game]] and [[adventure game]] released on October 15, 2026, by [[Toyful Games]]. Developed in [[Godot]], the game uses [[Steam|Steam (service)]] for online co-op, with a full version that allows joining and hosting and a free version that only allows joining. Its [[art style]] explicitly takes inspiration from {{i[[Flipnote Studio]]}}, using a limited [[color palette]] and [[dithering patterns|dither]] for textures.&pThe game features two large [[flightless birds|flightless bird]], [[Reason|Reason (Reason and Rhyme)]] and [[Rhyme|Rhyme (Reason and Rhyme)]], which explore [[islands|island]] to collect [[cogs|gear]] in order to escape with a [[slingshot]]. The players can use [[proximity chat]] to [[communicate|communication]], alongside [[emotes|emote]] and [[squawks|squawk]]. The puzzles often require cooperation between the players, using interactable objects and the environment to solve them.`,
+    date: "2026-12-22",
+    creator: "Warm_Wooly",
+  },
   "records (bits & bops)": {
     name: "Records ({{iBits & Bops}})",
     content: `<<shortMusic control in {{iBits & Bops}}short>><<img(src=cdn/all records b&b.png(cap=All the records.img>>{{bRecords}} are a music-controlling reward in {{i[[Bits & Bops]]}}, which can be played in the {{brecord player}}. Most records are earned by getting an Amazing or better on a [[minigame|minigames (Bits & Bops)]] or [[mixtape|mixtapes (Bits & Bops)]]. All records from mixtapes have a unique pattern along the record. Records come in through the [[mail|mail (Bits & Bops)]].&pWhen a record is played on the record player, the music playing in the store will be of that record. The "Shop Theme" record will dynamically change between [[Bop's Shop]] and [[Bop's Lounge]] based on the current part of the store the player is in. Some [[characters|list of Bits & Bops characters]] will have unique dialogue based on the state of the record player.&pWhile most records are obtained by getting an Amazing or better on a minigame/mixtape, giving their corresponding record, a few special records have other requirements. "Title Theme", "Shop Theme", and "Tutorial Theme" are all obtained at the start of the game, and "Credits Theme" is obtained by completing the [[Final Mixtape|Final Mixtape (Bits & Bops)]].&pThe record player has multiple interactable elements. The [[tonearm]] can be lifted and moved to the side. If a record is inserted while the tonearm is still down, the record will scratch, with [[Bop|Bop (Bits & Bops)]] or [[Bit|Bit (Bits & Bops)]] telling the player not to do that. Repeatedly doing so will award the [[pin|pins (Bits & Bops)]] Scratch the Itch, with "Whoever scratched the records" added to the "No Thanks" section in the credits. There is also a [[speed selector|speed settings (Bits & Bops)]] for 16, 33, 45, and 78 [[RPM|rotations per minute]], with 33 being the default.&pSome [[characters|list of Bits & Bops characters]] will react when the record player is changed:<<table{{bCharacter}}|{{bInteraction}}||[[Jazz|Jazz (Bits & Bops)]]|Will shake his head and comment when the RPM is not 33 or when the music is stopped.||[[Ravin|Ravin (Bits & Bops)]]|Will comment when the RPM is slow (16 or 33) or when the music is stopped; dances when the RPM is fast (45 or 78).||[[Rory|Rory (Bits & Bops)]]|Will comment when the RPM is not 33 or when the music is stopped; dances when the RPM is 33.||[[Whistly|Whistly (Bits & Bops)]]|Will look anxious and comment when the RPM is fast (45 or 78); he thanks the player if it is reverted.table>>`,
@@ -12217,6 +12229,12 @@ This is a [[gallery]] of images of [[Inverterate]]'s [[flow worm|flow worms (fic
     name: "Reverse Rune ({{iNot Lazy Chainmail}})",
     content: `<<shortCounterclockwise rune in {{iNot Lazy Chainmail}}short>><<info<<img(src=cdn/reverse rune nlc.png(cap=A reverse rune.img>>||{{bStats}}||{{b[[Rarity|Rarity (Minecraft)]]}}|Common||{{b[[Stack size|Stack size (Minecraft)]]}}|64||{{b[[Fire/lava&spresistance|Fire-resistant item (Minecraft)]]}}|Noinfo>>The {{breverse rune}} is a [[rune|runes (Not Lazy Chainmail)]] in the {{i[[Minecraft]]}} [[mod|mod (Minecraft)]] {{i[[Not Lazy Chainmail]]}}. It is used to apply [[Reversed|reversed (Not Lazy Chainmail)]] to [[pliers|pliers (Not Lazy Chainmail)]], making [[block rotation|plier block manipulation (Not Lazy Chainmail)]] go [[counterclockwise]].<<hrObtaininghr>><<hr2Meldinghr2>>The reverse rune can be melded in a [[Melder|Melder (Not Lazy Chainmail)]] using 1 [[rose gold nugget|rose gold nugget (Not Lazy Chainmail)]] and 1 [[smooth stone|smooth stone (Minecraft)]].<<hrUsagehr>><<hr2Rune castinghr2>>The reverse rune can be cast onto [[pliers|pliers (Not Lazy Chainmail)]], using 1 [[level|experience (Minecraft)]]. This is performed by holding the rune in the [[offhand|offhand (Minecraft)]] and the item to cast in the [[main hand|main hand (Minecraft)]], then using the rune with the required levels, applying [[Reversed|reversed (Not Lazy Chainmail)]]. The reverse rune will not cast if the item is already enchanted with Reversed.`,
     date: "2026-03-16",
+    creator: "Warm_Wooly",
+  },
+  "rhyme (reason and rhyme)": {
+    name: "Rhyme ({{iReason and Rhyme}})",
+    content: `<<shortRed bird player charactershort>><<img(src=cdn/rhyme rar.png(cap=Rhyme.(brightImgimg>>{{bRhyme}} is a [[penguin]]-like [[player character]] in {{i[[Reason and Rhyme]]}} who works alongside [[Reason|Reason (Reason and Rhyme)]] to solve [[puzzles|puzzle]].<<hrAppearancehr>><<img(src=cdn/rhyme model rar.png(cap=Rhyme's in-game model.(leftImgimg>>Rhyme has a red, pear-shaped body with a magenta underbelly and a red spherical floating head. They have a pair of large eyes with circular magenta marks, a smooth magenta [[comb|comb (anatomy)]], and a large yellow beak. Rhyme has a pair of small red wings and yellow feet, alongside a round magenta [[tail feather]].`,
+    date: "2026-12-22",
     creator: "Warm_Wooly",
   },
   "rhythm": {
@@ -17411,6 +17429,8 @@ const REDIRECTSTORAGE = {
   "rd (scp: devolved revamp)": {name: "RD ({{iSCP: Devolved Revamp}})", redirect: "Research Department ({{iSCP: Devolved Revamp}})"},
   "real": {name: "Real", redirect: "Reality"},
   "real world": {name: "Real world", redirect: "Reality"},
+  "reason (reason & rhyme)": {name: "Reason ({{iReason & Rhyme}})", redirect: "Reason ({{iReason and Rhyme}})"},
+  "reason & rhyme": {name: "{{iReason & Rhyme}}", redirect: "{{iReason and Rhyme}}"},
   "record player (bits & bops": {name: "Record player ({{iBits & Bops}})", redirect: "Records ({{iBits & Bops}})"},
   "recycle": {name: "Recycle", redirect: "Recycling"},
   "recycled": {name: "Recycled", redirect: "Recycling"},
@@ -17419,6 +17439,7 @@ const REDIRECTSTORAGE = {
   "replay (yomih)": {name: "Replay ({{iYOMIH}})", redirect: "Replay ({{iYour Only Move Is HUSTLE}})"},
   "republic of cameroon": {name: "Republic of Cameroon", redirect: "Cameroon"},
   "retro bloxy cola (hexaria)": {name: "Retro Bloxy Cola ({{iHexaria}})", redirect: "Afternoon Delight ({{iHexaria}})"},
+  "rhyme (reason & rhyme)": {name: "Rhyme ({{iReason & Rhyme}})", redirect: "Rhyme ({{iReason and Rhyme}})"},
   "rimming (mint)": {name: "Rimming (mint)", redirect: "Upsetting (mint)"},
   "rimming machine": {name: "Rimming machine", redirect: "Upsetting mill"},
   "rimming mill": {name: "Rimming mill", redirect: "Upsetting mill"},
