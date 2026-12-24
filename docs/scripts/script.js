@@ -1134,7 +1134,7 @@ if (URL_ID.includes("author: ")) {
   }
   
   PAGE[URL_ID] = {
-    name: "List of all pages made by " + searchAuthor,
+    name: "List of all pages made/edited by " + searchAuthor,
     content: authorContent,
     date: "today",
     creator: "automatic generation",
