@@ -1,5 +1,5 @@
 // Warm_Wooly
-// 12/19/26 v1.303
+// 12/24/26 v1.304
 // Get constant variables from pages.js
 const PAGE = PAGESTORAGE
 const REDIRECT = REDIRECTSTORAGE
@@ -1684,7 +1684,7 @@ function wikifyText(text) {
       if (localStorage.getItem("toggleImage") == "disabled") { // Hide images if disabled
         finalFile = fileFull[1]
       } else {
-        finalFile = '<div class="image' + classes + '"><img onclick="expandImage(`' + caption[0] + '`)"  oncontextmenu="if (true) { popup(`' + caption[0] + '`, `' + brightness +'`, event); event.preventDefault(); }" id="' + caption[0] + '" src="' + caption[0] + '" alt="' + caption[0] + '" class="unexpandedImage ' + brightness + '">' + caption[1] + '</div>' + fileFull[1] 
+        finalFile = '<div class="image' + classes + '"><img onclick="expandImage(`' + caption[0] + '`)"  oncontextmenu="if (shift) { popup(`' + caption[0] + '`, `' + brightness +'`, event); event.preventDefault(); }" id="' + caption[0] + '" src="' + caption[0] + '" alt="' + caption[0] + '" class="unexpandedImage ' + brightness + '">' + caption[1] + '</div>' + fileFull[1] 
       }
       
       completeText += finalFile
@@ -2355,8 +2355,9 @@ function insertTextWithUndo(input, text, start, end, cursorPos) {
   input.dispatchEvent(new Event('input', { bubbles: true }));
 }
 
-
+shift = false;
 document.addEventListener('keydown', (event) => {
+  if (event.key === "Shift") { shift = true; }
   if (checkIfEditing()) { 
     // Verifies the user is trying to edit
     const selectedInput = document.activeElement;
@@ -2419,6 +2420,10 @@ document.addEventListener('keydown', (event) => {
     }
   }
 });
+
+document.addEventListener('keyup', function(event) {
+  if (event.key === "Shift") { shift = false; }
+})
 
 // Determine if the page exists, and if not, create a message
 var pageType = undefined

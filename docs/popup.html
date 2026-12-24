@@ -149,8 +149,7 @@
 </head>
 
 <body id="Body">
-  <!-- oncontextmenu= -->
-  <div id="ImageExpander" class="hidden PopupImg" oncontextmenu="popupResize(); event.preventDefault();">
+  <div id="ImageExpander" class="hidden PopupImg" ondblclick="popupResize(); event.preventDefault();">
     <img id="ExpandedImage"><div id="ImageCover" style="width: 100%; height: 100%; position: absolute;"></div></img>
   </div>
 
