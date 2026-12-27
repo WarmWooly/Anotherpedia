@@ -1,5 +1,5 @@
 // Warm_Wooly
-// 12/26/26 v1.857
+// 12/27/26 v1.858
 
 // Stores page data
 const PAGESTORAGE = {
@@ -2892,6 +2892,12 @@ Following the [[American Indian Wars]], Congress became worried at the poor stat
     name: "Chronological order",
     content: `<<shortOrdering system based on timeshort>><<img(src=cdn/chronological order.png(cap=A [[timeline]] with events in chronological order.img>>{{bChronological order}} is an [[ordering system]] where each [[item]] is placed based on the [[time]] they occurred, with the [[earlier]] [[events|event]] coming before those that occurred after it.`,
     date: "2024-07-31",
+    creator: "Warm_Wooly",
+  },
+  "chronoportals": {
+    name: "{{iChronoportals}}",
+    content: `<<img(src=cdn/chronoportals.svg(cap=The icon for {{iChronoportals}}.img>>{{b{{iChronoportals}}}} is a [[puzzle|puzzle video game]] [[sandbox game]] created by [[Francisco Rodríguez-Fortuño]] and released on December 2, 2026.<<ref(content=link|https://frarodfo.itch.io/chronoportals/devlog/1826145/launch-of-chronoportals(text=refCountref>> Its main mechanic is using [[chronoportals|portal (Chronoportals)]] that can move [[particles|particle (Chronoportals)]] through both [[space]] and [[time]] to reach [[targets|target (Chronoportals)]]. The game allows the player to have particles go to the [[past]] and [[future]], even allowing them to interact with themselves. <<vid(src=cdn/chronoportals example.mp4(cap=A particle traveling into the past to hit its past self into the portal.vid>>[[Time paradoxes|Temporal paradox]] may occur (such as having a particle intercept its past self in a way that the original particle wouldn't be made; [[grandfather paradox]]), with the goal of making a timeline which is self-consistent while filling all targets with particles. Users are able to [[create levels|user-generated content]] and share them as links to <<link(src=https://chronoportals.com/(text=chronoportals.comlink>>.`,
+    date: "2026-12-27",
     creator: "Warm_Wooly",
   },
   "chubik": {
@@ -10799,7 +10805,7 @@ This is a [[gallery]] of images of [[Inverterate]]'s [[flow worm|flow worms (fic
   },
   "orthogonal domino (topplebit)": {
     name: "Orthogonal domino ({{iToppleBit}})",
-    content: `<<shortSingle-direction cell in {{iToppleBit}}short>><<img(src=cdn/orthogonal domino topplebit.png(cap=An orthogonal domino.img>>The {{borthogonal domino}} is a [[cell|cells (ToppleBit)]] in {{i[[ToppleBit]]}} that carries the falling state in a single direction. The orthogonal domino is the simplest cell, facing north/south or east/west. The orthogonal domino turns to face the direction it is being pushed from, and will continue to topple the next cell in that same direction. If the orthogonal domino is being pushed from two directions (i.e. south and east) at the same time, it will prioritize falling in its set direction. If an orthogonal domino has already fallen, it cannot be pushed again.`,
+    content: `<<shortSingle-direction cell in {{iToppleBit}}short>><<img(src=cdn/orthogonal domino topplebit.png(cap=An orthogonal domino.img>>The {{borthogonal domino}} is a [[cell|cells (ToppleBit)]] in {{i[[ToppleBit]]}} that carries the falling or unfalling state in a single direction. The orthogonal domino is the simplest cell, facing north/south or east/west. The orthogonal domino turns to face the direction it is being pushed from, and will continue to topple the next cell in that same direction. If the orthogonal domino is being pushed from two directions (i.e. south and east) at the same time, it will prioritize falling in its set direction. If an orthogonal domino has already fallen, it cannot be pushed until it has unfallen.`,
     date: "2025-06-27",
     creator: "Warm_Wooly",
   },
@@ -15021,7 +15027,7 @@ This is a [[gallery]] of images of [[Inverterate]]'s [[flow worm|flow worms (fic
   },
   "time": {
     name: "Time",
-    content: `<<shortMovement of the universeshort>><<img(src=cdn/time.png(cap=A [[clipart]] of a [[clock]].(brightImgimg>>{{bTime}} is the unidirectional movement that is unable to be [[reversed|Reversal]]. The current [[position]] of time is known as the [[present]].&pTime is considered highly [[valuable|Value]], especially to [[humans|Human]]. This is because of the fact that [[life]] will [[end|Death]] at some point due to [[entropy]] increasing with time, which also spells the end of all life [[eventually|Future]]. As noted in the [[second law of thermodynamics]]:<<quo"Any spontaneously occurring [[process]] will always lead to an [[escalation]] in the entropy of the [[universe]]."quo>>Under [[general relativity]], time is [[relative]], which contrasts with time in [[quantum mechanics]], which is moving at a constant rate. This is known as the [[problem of time]].`,
+    content: `<<shortMovement of the universeshort>><<img(src=cdn/time.png(cap=[[Clipart]] of a [[clock]].(brightImgimg>>{{bTime}} is the unidirectional continuation of [[existence]] within the [[universe]]. The current [[position]] of time is known as the [[present]], which proceeds the [[past]] and precedes the [[future]].&pTime is extremely [[valuable|value]] to [[humanity]] due to the nature of [[life]] eventually [[ending|death]].`,
     date: "2023-08-29",
     creator: "Warm_Wooly",
   },
@@ -15111,7 +15117,7 @@ This is a [[gallery]] of images of [[Inverterate]]'s [[flow worm|flow worms (fic
   },
   "topplebit": {
     name: "{{iToppleBit}}",
-    content: `<<shortDomino simulation by Kyowob Devshort>><<img(src=cdn/topplebit.png(cap=The [[logo]] for {{iToppleBit}}.img>>{{b{{iToppleBit}}}} is a [[deterministic|deterministic simulation]] [[simulation|simulation game]] [[video game]] by [[Kyowob Dev]] of [[domino toppling]], first being available on May 2025 on [[itch.io]].<<ref(content=link|https://kyowobdev43.itch.io/topplebit(text=refCountref>> {{iToppleBit}} is designed like a [[cellular automaton]], using a [[grid]] of square cells to determine the interactions between dominoes. <<AsofJune 2025>>, {{iToppleBit}} has 6 types of [[cells|cells (ToppleBit)]]: the [[orthogonal domino|orthogonal domino (ToppleBit)]], the [[diagonal domino|diagonal domino (ToppleBit)]], the [[fork domino|fork domino (ToppleBit)]], the [[trigger|trigger (ToppleBit)]], the [[click trigger|click trigger (ToppleBit)]], and the [[crossover|crossover (ToppleBit)]]. Using these cells, simple [[artworks|domino artwork]] and [[computers|domino computer]] can be made, saved, and shared.<<img(src=cdn/topplebit anotherpedia.gif(cap=The word {{iAnotherpedia}} written out in {{iToppleBit}}.img>>`,
+    content: `<<shortDomino simulation by Kyowob Devshort>><<img(src=cdn/topplebit.png(cap=The [[logo]] for {{iToppleBit}}.img>>{{b{{iToppleBit}}}} is a [[deterministic|deterministic simulation]] [[simulation|simulation game]] [[video game]] by [[Kyowob Dev]] of [[domino toppling]], first being available on May 2025 on [[itch.io]].<<ref(content=link|https://kyowobdev43.itch.io/topplebit(text=refCountref>> {{iToppleBit}} is designed like a [[cellular automaton]], using a [[grid]] of square cells to determine the interactions between dominoes. <<AsofDecember 2026>>, {{iToppleBit}} has 8 types of [[cells|cells (ToppleBit)]]: [[orthogonal domino|orthogonal domino (ToppleBit)]], [[diagonal domino|diagonal domino (ToppleBit)]], [[fork domino|fork domino (ToppleBit)]], [[trigger|trigger (ToppleBit)]], [[click trigger|click trigger (ToppleBit)]], the [[crossover|crossover (ToppleBit)]], [[unfaller|unfaller (ToppleBit)]], and [[refaller|refaller (ToppleBit)]]. Using these cells, simple [[artworks|domino artwork]] and [[computers|domino computer]] can be made, saved, and shared.<<img(src=cdn/topplebit anotherpedia.gif(cap=The word {{iAnotherpedia}} written out in {{iToppleBit}}.img>>`,
     date: "2025-06-27",
     creator: "Warm_Wooly",
   },
@@ -15531,7 +15537,7 @@ This is a [[gallery]] of images of [[Inverterate]]'s [[flow worm|flow worms (fic
   },
   "universe": {
     name: "Universe",
-    content: `<<shortContainer of realityshort>><<img(src=cdn/universe.jpg(cap=An [[image]] of the [[cosmic microwave background]] from [[NASA]].img>>The {{buniverse}} is filled with all known [[matter]] and [[energy]], constituting all of [[reality]].<<hrObservabilityhr>>The universe is often discussed in two parts: the observable universe and the unobservable universe. They are defined based on if [[light]] traveling from that [[location]] would reach [[us|Humanity]]. Anything that can be [[measured|Measurement]] is inside the observable universe, hence, the observability. The observable universe is currently 94 billion [[light years|Light Year]] in [[diameter]].&pDue to the nature of the unobservable universe, it is [[impossible]] to determine the [[size]] or contents.<<hrBirthhr>>{{tMain page: [[Big Bang]]}}&spThe current theory for the born of the universe is with an [[event]] called the Big Bang. All matter was condensed into a single point, and at a random moment, everything expanded in a sort of [[explosion]]. The expansion is continuing, leading to the worrisome [[end of the universe|Big Rip]]. The universe is roughly 13.8 billion years old.<<hrSimulationhr>>{{tMain page: [[Simulation Theory]]}}&spIt is theorized that the universe is a [[simulation]] created by an advanced species, and that we're inside of it. One of the main reasons is that the Big Bang seemed to be when the universe "turned on". This is a possibility, but it would require immense power and computing technologies that we haven't even comprehended yet.`,
+    content: `<<shortContainer of realityshort>><<img(src=cdn/universe.jpg(cap=An [[image]] of the [[cosmic microwave background]] from [[NASA]].img>>The {{buniverse}} comprises all of [[existence]], including all [[matter]] and [[energy]] within [[space]] and [[time]].<<hrObservabilityhr>>The universe is often discussed in two parts: the observable universe and the unobservable universe. They are defined based on if [[light]] traveling from that [[location]] would reach [[us|Humanity]]. Anything that can be [[measured|Measurement]] is inside the observable universe, hence, the observability. The observable universe is currently 94 billion [[light years|Light Year]] in [[diameter]].&pDue to the nature of the unobservable universe, it is [[impossible]] to determine the [[size]] or contents.<<hrBirthhr>>{{tMain page: [[Big Bang]]}}&spThe current theory for the born of the universe is with an [[event]] called the Big Bang. All matter was condensed into a single point, and at a random moment, everything expanded in a sort of [[explosion]]. The expansion is continuing, leading to the worrisome [[end of the universe|Big Rip]]. The universe is roughly 13.8 billion years old.<<hrSimulationhr>>{{tMain page: [[Simulation Theory]]}}&spIt is theorized that the universe is a [[simulation]] created by an advanced species, and that we're inside of it. One of the main reasons is that the Big Bang seemed to be when the universe "turned on". This is a possibility, but it would require immense power and computing technologies that we haven't even comprehended yet.`,
     date: "2023-08-29",
     creator: "Warm_Wooly",
   },
