@@ -1,5 +1,5 @@
 // Warm_Wooly
-// 12/25/26 v1.857
+// 12/26/26 v1.857
 
 // Stores page data
 const PAGESTORAGE = {
@@ -5573,6 +5573,12 @@ As the population of Englishmen decreased in Ireland, Gaelic peasants took up jo
     date: "2023-09-01",
     creator: "Warm_Wooly",
   },
+  "floracelo": {
+    name: "Floracelo",
+    content: `<<img(src=cdn/floracelo.png(cap=Floracelo.img>>{{bFloracelo}} refers to the [[Floradinn]] [[sona|-sona]] of [[CeloCogumelo]], first posted to [[Twitter]] on December 9, 2026.<<ref(content=link|https://x.com/CeloTwiiter/status/2130854847800901857(text=refCountref>> He would later repost Floracelo with a "[[draw this in your style]]" image on the 13th.<<ref(content=link|https://x.com/CeloTwiiter/status/2132205552176345102(text=refCountref>><<hrCharacter informationhr>>Floracelo takes on the appearance of a Floradinn, having a blue body with tan spots. His petals are a darker blue. He has large, fuzzy arms with dark blue ends. Around his neck is a fuzzy collar, and on the top of his head are a pair of large ears. Floracelo is shown wearing [[eyeliner]].`,
+    date: "2026-12-26",
+    creator: "Warm_Wooly",
+  },
   "florida": {
     name: "Florida",
     content: `<<shortU.S. stateshort>><<img(src=cdn/florida.png(cap=A [[map]] of Florida.<<ref(content=link|https://www.worldatlas.com/maps/united-states/florida(text=refCountref>>img>>{{bTexas}} is a [[state|U.S. state]] in the [[United States]], [[bordering]] [[Alabama]], [[Georgia]], the [[Gulf of Mexico]], and the [[Atlantic Ocean]]. Florida's [[capital|capital city]] is [[Tallahassee|Tallahassee, Florida]].`,
@@ -9137,7 +9143,7 @@ This is a [[gallery]] of images of [[Inverterate]]'s [[flow worm|flow worms (fic
   },
   "melongod": {
     name: "MelonGod",
-    content: `<<short{{iUndertale}}/{{iDeltarune}} YouTuber and Twitch streamershort>><<img(src=cdn/melongod.jpg(cap=MelonGod's [[pfp|profile picture]].img>>{{bMelonGod}} is an {{i[[Undertale]]}}/{{i[[Deltarune]]}} [[YouTuber]] and [[Twitch streamer]].<<ref(content=link|https://www.youtube.com/@melongod77(text=refCountref>><<ref(content=link|https://www.twitch.tv/melongod77(text=refCountref>> They were born on October 31, 2007, making them <<age10-31-2007age>> years old. MelonGod is especially known for their [[modded|Undertale modding]] [[playthroughs|playthrough]], many specifically made for MelonGod. They are represented with their own [[OC|original character]] of [[Frisk|Frisk (Undertale)]], stylized with a red and green striped shirt, brown hair with a [[watermelon]] [[hair clip]], [[red-dyed|hair dye]] [[face framing layers|face framing layer]], red [[pupils|pupil]], and reddish [[cheeks|cheek]], which they use as their [[PNGTuber]] model. <<img(src=cdn/melongod model.gif(cap=MelonGod's idle and speaking models.img>>Most of their [[YouTube]] videos are [[stream highlights]] from [[Twitch|Twitch (service)]]. They also have three [[second channels|second channel]]: [[MelonGod77]], [[MelonGod: WITH LYRICS]], and [[Tyzappler77]].`,
+    content: `<<short{{iUndertale}}/{{iDeltarune}} YouTuber and Twitch streamershort>><<img(src=cdn/melongod.jpg(cap=MelonGod's [[pfp|profile picture]].img>>{{bMelonGod}} is an {{i[[Undertale]]}}/{{i[[Deltarune]]}} [[YouTuber]] and [[Twitch streamer]].<<ref(content=link|https://www.youtube.com/@melongod77(text=refCountref>><<ref(content=link|https://www.twitch.tv/melongod77(text=refCountref>> They were born on October 31, 2007, making them <<age10-31-2007age>> years old. MelonGod is especially known for their [[modded|Undertale modding]] [[playthroughs|playthrough]], many specifically made for MelonGod. They are represented with their own [[OC|original character]] of [[Frisk|Frisk (Undertale)]], stylized with a red and green striped shirt, brown hair with a [[watermelon]] [[hair clip]], [[red-dyed|hair dye]] [[face framing layers|face framing layer]], red [[pupils|pupil]], and reddish [[cheeks|cheek]], which they use as their [[PNGTuber]] model. <<img(src=cdn/melongod model 26.gif(cap=MelonGod's idle and speaking models.img>>Most of their [[YouTube]] videos are [[stream highlights]] from [[Twitch|Twitch (service)]]. They also have three [[second channels|second channel]]: [[MelonGod77]], [[MelonGod: WITH LYRICS]], and [[Tyzappler77]].`,
     date: "2025-10-04",
     creator: "Warm_Wooly",
   },
