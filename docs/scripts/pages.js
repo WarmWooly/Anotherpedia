@@ -11637,6 +11637,12 @@ This is a [[gallery]] of images of [[Inverterate]]'s [[flow worm|flow worms (fic
     date: "2024-04-06",
     creator: "Warm_Wooly",
   },
+  "pord": {
+    name: "Pord",
+    content: `<<shortThird option theory temperatureshort>><<img(src=cdn/pord.jpg(cap=Pord off of hot and cold.img>>{{bPord}} is a [[third option theory]] [[meme|internet meme]], acting as a third option between [[hot]] and [[cold]] [[temperatures|temperature]]. It was first posted by [[slinkybox]] to [[Twitter]] on November 26, 2026.<<ref(content=link|https://x.com/slinkybox/status/2125971517137932585(text=refCountref>> slinkybox would also specify that pord is not a stand-in for [[temperate]] (between hot and cold) or [[humid|humidity]].<<ref(content=link|https://x.com/slinkybox/status/2126022157847380078(text=refCountref>> It is shown to be associated with the [[color]] [[green]]. It may be associated with [[pleccative numbers|pleccatives]], with [[positive|positive numbers]] being hot, [[negative|negative numbers]] being cold, and pleccative being pord. For example, ❘50 &deg[[C|Celsius]] (pleccative 50) would be very pord.`,
+    date: "2026-12-27",
+    creator: "Warm_Wooly",
+  },
   "pork and mash (boiled)": {
     name: "Pork and Mash ({{iBoiled}})",
     content: `<<shortPotato and pork meal in {{iBoiled}}short>><<info<<img(src=cdn/pork and mash boiled.png(cap=pork and mash.img>>||{{bStats}}||{{b[[Rarity|Rarity (Minecraft)]]}}|Common||{{b[[Stack size|Stack size (Minecraft)]]}}|64||{{b[[Fire/lava&spresistance|Fire-resistant item (Minecraft)]]}}|No||{{b[[Hunger|hunger (Minecraft)]]}}|11 (5.5 shanks)||{{b[[Saturation|Saturation (Minecraft)]]}}|17.6 (8.8 shanks)info>>{{bPork and mash}} is a [[food|food (Minecraft)]] in the {{i[[Minecraft]]}} [[mod|mod (Minecraft)]] {{i[[Boiled|Boiled (Minecraft mod)]]}}.<<hrObtaininghr>><<hr2Craftinghr2>>Pork and mash can be [[crafted|crafting (Minecraft)]] with 1 [[boiled pork|boiled pork (Boiled)]] and 1 [[boiled potato|boiled potato (Boiled)]] (shapeless).<<hrUsagehr>><<hr2Foodhr2>>Pork and mash can be eaten as [[food|food (Minecraft)]] to restore hunger and saturation.`,
@@ -14983,6 +14989,12 @@ This is a [[gallery]] of images of [[Inverterate]]'s [[flow worm|flow worms (fic
     date: "2023-08-30",
     creator: "Warm_Wooly",
   },
+  "third option theory": {
+    name: "Third option theory",
+    content: `<<shortLate-2026 internet meme trendshort>><<img(src=cdn/pord thermometer.jpg(cap=A [[thermometer]] that accomodates pord.<<ref(content=link|https://x.com/slinkybox/status/2126833963633410547(text=refCountref>>img>>The {{bthird option theory}} or {{bthird option meme}} is a late-November 2026 [[meme|internet meme]] in which a third option is given between [[terms|term]] that already form a [[dichotomy]]. Examples include [[pord]] (off of [[hot]] and [[cold]]) and [[pleccative numbers|plecatives]] (off of [[positive|positive numbers]] and [[negative numbers]]). Notably, these third options are not a middle point between the dichotomy (like [[temperate]] between hot and cold), but an entirely different element to the preexisting system. Their popularity is boosted by the [[absurdity]] of creating [[fictional|fiction]] extensions of everyday systems, with their [[naming|etymology]] often strange to match.`,
+    date: "2026-12-27",
+    creator: "Warm_Wooly",
+  },
   "thomas edison": {
     name: "Thomas Edison",
     content: `<<shortAmerican invetorshort>><<img(src=cdn/thomas edison.png(cap=Thomas Edison.img>>{{bThomas Alva Edison}} was an [[American|Americans]] [[inventor]] who is well-known for his [[inventions|invention]] of the [[phonograph]] and the [[incandescent light bulb]]. He was born on February 11, 1847 in [[Ohio]], but then lived his [[childhood]] in [[Michigan]].&pAs a [[teenager]], he [[sold|newspaper hawker]] [[newspapers|newspaper]], [[candy]], and [[vegetables|vegetable]] to [[people]] going on [[trains|train]], saving up for [[equipment]] for his [[experiments|experiment]]. He even created his own paper, {{i[[Grand Trunk Herald]]}}, which he sold with the rest of his papers. He later moved to [[Louisville|Louisville, Kentucky]], [[Kentucky]] to work for [[Western Union]] when he was 19, where in 1867 he was [[fired|firing]] for spilling [[sulfiric acid]] from a [[lead-acid battery]], which went through the [[floor]] onto the [[desk]] of his [[boss]].&pOn June 1, 1869, Thomas Edison made his first [[patent]] for an [[electric vote recorder]] ([[U.S. Patent 90646]]).&pOn October 18, 1931, Edison [[died|death]] at the age of 84.`,
@@ -17630,6 +17642,7 @@ const REDIRECTSTORAGE = {
   "the united republic of anotherpedia": {name: "The United Republic of Anotherpedia", redirect: "Anotherpedia (Miraheze)"},
   "the world (xxi) (balatro)": {name: "The World (XXI) ({{iBalatro}})", redirect: "The World ({{iBalatro}})"},
   "thelonen00b": {name: "TheLoneN00b", redirect: "Huggbees"},
+  "third option meme": {name: "Third option meme", redirect: "Third option theory"},
   "thirty": {name: "Thirty", redirect: "30"},
   "thirty eight": {name: "Thirty eight", redirect: "38"},
   "thirty five": {name: "Thirty five", redirect: "35"},
