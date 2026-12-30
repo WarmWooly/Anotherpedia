@@ -1,5 +1,5 @@
 // Warm_Wooly
-// 12/29/26 v1.859
+// 12/30/26 v1.860
 
 // Stores page data
 const PAGESTORAGE = {
@@ -2357,6 +2357,12 @@ const PAGESTORAGE = {
     date: "2026-10-07",
     creator: "Warm_Wooly",
   },
+  "camera firearm mount": {
+    name: "Camera firearm mount",
+    content: `<<shortRifle-based camera mountshort>><<img(src=cdn/camera firearm stock.jpg(cap=A [[toy]] camera gun mount.<<ref(content=link|https://www.onesourceauctions.com/auction-lot/rare-vintage-1974-aurora-ready-ranger-tele-photo_2844B018A8(text=refCountref>>img>>A {{bcamera firearm mount}} is a niche [[camera mount]] designed similarly to a [[rifle stock|stock (firearms)]]. The [[camera]] mounts on top, with the stock resting on the [[photographer]]'s [[shoulder]] to stabilize it. The mount may also have a [[trigger|trigger (firearms)]] for taking photos. The primary upside is the ability to aim the camera like a rifle, allowing for higher accuracy when photographing fast-moving subjects (notably [[wildlife|wildlife photography]]). However, it can increase the difficulty of adjusting the [[lens|camera lens]] and other camera settings, as it is further away from the hands when taking photos.`,
+    date: "2026-12-30",
+    creator: "Warm_Wooly",
+  },
   "cameroon": {
     name: "Cameroon",
     content: `<<shortCountry in central Africashort>><<img(src=cdn/cameroon flag.png(cap=The [[flag]] of Cameroon.img>>The {{bRepublic of Cameroon}}, commonly known as {{bCameroon}}, is a [[country]] in [[central|central Africa]] [[Africa]], bordering [[Nigeria]] to the west, [[Chad]] to the north, the [[Central African Republic]] to the east, and the [[Republic of Congo]] and [[Equatorial Guinea]] to the south. The [[Gulf of Guinea]] is to the southwest of Cameroon. The [[capital]] of Cameroon is [[Yaoundé]]. The [[national languages|national  language]] of Cameroon are [[French|French language]] and [[English|English language]]. <<Asof2021>>, Cameroon has a [[population]] of roughly 27.2 million and takes up an [[area]] of 183,569 [[mi|mile]]{{s-u2}}.`,
@@ -4044,6 +4050,12 @@ Following the [[American Indian Wars]], Congress became worried at the poor stat
     name: "Desert Eagle XIX ({{iSCP: Devolved Revamp}})",
     content: `<<shortAB Level 1 gunshort>><<info<<img(src=cdn/desert eagle xix scpdr.png(cap=The icon for the Desert Eagle XIX.img>>||{{bStats}}||{{bMax ammo}}|7||{{bAutomatic}}|No||{{bFirerate}}|0.25 sec||{{bReload time}}|3 sec||{{bDamage}}|18||{{bHeadshot dmg}}|37info>>The {{bDesert Eagle XIX}} (or {{bDeagle}}) is a [[gun|guns (SCP: Devolved Revamp)]] in {{i[[SCP: Devolved Revamp]]}} given to members of the [[Administrative Branch|Administrative Branch (SCP: Devolved Revamp)]] at level 1. Its low ammo capacity and firerate are supplemented by a very high damage per bullet. Considering that it's the only weapon AB members have, it's better than nothing!`,
     date: "2025-11-16",
+    creator: "Warm_Wooly",
+  },
+  "desire path": {
+    name: "Desire path",
+    content: `<<shortUnplanned path from foot trafficshort>><<img(src=cdn/desire path.jpg(cap=A desire path between sidewalks.img>>A {{bdesire path}} is an unplanned [[path|trail]] made by repeated [[traffic]] through an area, usually through [[grass]] in an [[urban|urban area]] or [[suburban|suburb]] space. They are contrasted with nearby [[roads|road]] and [[sidewalks|sidewalk]], often cutting between them to form a [[shortcut]]. Desire paths can be used to show where [[people|person]] and [[animals|animal]] travel, which in turn can be used as a guide for new sidewalks or cleared trails.`,
+    date: "2026-12-30",
     creator: "Warm_Wooly",
   },
   "destructive leather padding (not lazy chainmail)": {
@@ -6222,6 +6234,12 @@ This is a [[gallery]] of images of [[Inverterate]]'s [[flow worm|flow worms (fic
     name: "{{iGlossodoris rufomarginata}}",
     content: `<<shortSpecies of nudibranchshort>><<img(src=cdn/glossodoris rufomarginata.jpg(cap=A {{iGlossodoris rufomarginata}}.img>>{{i{{bGlossodoris rufomarginata}}}} is a [[species]] of [[sea slug]] by many names, being a [[nudibranch]] (a [[gastropod]] [[mollusk|Mollusca]]) in the [[family|family (biology)]] of [[Chromodorididae]].<<hrAppearance and behaviorhr>>Growing up to 2 [[inches|inch]] long, a {{iGlossodoris rufomarginata}} is a solid white covered in orangish-brown dots, with a thick white wavy brim tipped with the same brown speckles. The edge of its foot is a solid white. Its [[rhinophores|rhinophore]] (eyes) and [[branchial plume]] (back structure) can be [[retracted|retraction]], sharing similar coloration as the rest of its body.&pIt can be found in many parts of the [[Indo-Pacific]], with the main [[populations|population]] located near [[Hawaii]] and [[Sri Lanka]]. It prefers to stay [[hidden]] in [[reefs|coral reef]], [[rocks|rock formation]], or in [[shade]]. They are mainly active during the [[day|daytime]], congregating near [[sea sponges|sea sponge]] to feed.<<hrNameshr>>The following is a [[list]] of [[names|common name]] that {{iGlossodoris rufomarginata}} are called by (some terms are interchangeable):;;Caramel nudibranch|Dorid nudibranch|Girdled nudibranch|Orange-margined glossodoris|White-margin sea slug;;`,
     date: "2023-12-04",
+    creator: "Warm_Wooly",
+  },
+  "glow-in-the-dark yarn": {
+    name: "Glow-in-the-dark yarn",
+    content: `<<shortYarn that glows after light exposureshort>><<img(src=cdn/glow-in-the-dark yarn.jpg(cap=Small [[skeins|skein (unit)]] of glow yarn.img>>{{t'Glow yarn' redirects here. For the [[artificial fly]], see [[roe yarn]].}}}}&sp{{bGlow-in-the-dark yarn}} (also called {{bglow yarn}}) is [[yarn]] that is [[phosphorescent|phosphorescence]], where it emits a soft [[glow in the dark]] after being exposed to [[light]]. Glow-in-the-dark yarn is predominantly used in [[knitting]] and [[crocheting|crochet]], including [[stuffed toys|stuffed toy]], [[clothing]], and [[blankets|blanket]]. While the yarn is sold in many colors, the resulting glow tends to be light green, like other glow-in-the-dark products. It may also be a mix of normal and glowing yarn, causing a stripe effect while glowing. Glow-in-the-dark yarn is also sold in smaller quantities due to the additional cost to make the yarn glow.<<img(src=cdn/glow-in-the-dark amigurumi.png(cap={{i[[Amigurumi]]}} using glow yarn.<<ref(content=link|https://www.reddit.com/r/crochet/comments/poxbcc/glow_in_the_deal_oogie_boogie_and_ghost_made_with/(text=refCountref>>(leftImgimg>>`,
+    date: "2026-12-30",
     creator: "Warm_Wooly",
   },
   "glow berry jam (boiled)": {
@@ -12417,6 +12435,12 @@ This is a [[gallery]] of images of [[Inverterate]]'s [[flow worm|flow worms (fic
     date: "2025-11-12",
     creator: "Warm_Wooly",
   },
+  "roe yarn": {
+    name: "Roe yarn",
+    content: `<<shortEgg-pattern artifical flyshort>><<img(src=cdn/glow egg yarn.avif(cap=Multiple [[colors|fishing lure coloration]] of roe yarn.img>>{{bRoe yarn}} (also called {{bglow yarn}} or {{begg yarn}}) is a thick [[yarn]] used for making an egg-pattern [[artificial fly]] as a [[lure|fishing lure]] for [[fly fishing]]. It glows under [[UV light|Ultraviolet]] and can absorb [[scents|fishing lure scent]]. The yarn is tied to the [[hook|fishing hook]], which is used to attract [[fish]].`,
+    date: "2026-12-30",
+    creator: "Warm_Wooly",
+  },
   "rohuzz": {
     name: "Rohuzz",
     content: `<<shortPortmanteau of Roblox and huzzshort>><<img(src=cdn/rohuzz.png(cap=A person making fun of Roblox players purchasing accessories to impress the "rohuzz".img>>{{bRohuzz}}, or {{bruzz}}, is a [[portmanteau]] of [[Roblox]] and [[huzz]], describing individuals falling under the umbrella [[slang]] term "huzz" within Roblox. The term is seen on [[TikTok]] to refer to players (often [[teenagers|teenager]]) who try to pull rohuzz with their [[rizz]] in-game, despite the fact that Roblox is not a [[dating site]].`,
@@ -16841,6 +16865,11 @@ const REDIRECTSTORAGE = {
   "bush": {name: "Bush", redirect: "Shrub"},
   "bushes": {name: "Bushes", redirect: "Shrub"},
   "businesswoman": {name: "Businesswoman", redirect: "Businessman"},
+  "camera firearm stock": {name: "Camera firearm stock", redirect: "Camera firearm mount"},
+  "camera gun stock": {name: "Camera gun stock", redirect: "Camera firearm mount"},
+  "camera rifle stock": {name: "Camera rifle stock", redirect: "Camera firearm mount"},
+  "camera gun mount": {name: "Camera gun mount", redirect: "Camera firearm mount"},
+  "camera rifle mount": {name: "Camera rifle mount", redirect: "Camera firearm mount"},
   "cameroon national herbarium": {name: "Cameroon National Herbarium", redirect: "National Herbarium of Cameroon"},
   "cannon ball": {name: "Cannon ball", redirect: "Cannonball"},
   "canon vs fanon": {name: "Canon vs fanon", redirect: "Fanon vs canon"},
@@ -16944,6 +16973,8 @@ const REDIRECTSTORAGE = {
   "deciet": {name: "Deciet", redirect: "Deception"},
   "decorative body pillow": {name: "Decorative body pillow", redirect: "Long pillow"},
   "dejavi (7þ)": {name: "Dejavi (7Þ)", redirect: "Dejavi (7thorn)"},
+  "desire line": {name: "Desire line", redirect: "Desire path"},
+  "desire trail": {name: "Desire trail", redirect: "Desire path"},
   "discard (balatro)": {name: "Discard ({{iBalatro}})", redirect: "Discarding ({{iBalatro}})"},
   "discards (balatro)": {name: "Discards ({{iBalatro}})", redirect: "Discarding ({{iBalatro}})"},
   "discord mod": {name: "Discord mod", redirect: "Discord moderator"},
@@ -16988,6 +17019,7 @@ const REDIRECTSTORAGE = {
   "early bird gets the worm": {name: "Early bird gets the worm", redirect: "Early bird catches the worm"},
   "edition (balatro)": {name: "Edition ({{iBalatro}})", redirect: "Editions ({{iBalatro}})"},
   "edt": {name: "EDT", redirect: "Eastern daylight time"},
+  "egg yarn": {name: "Egg yarn", redirect: "Roe yarn"},
   "eighteen": {name: "Eighteen", redirect: "18"},
   "ein": {name: "EIN", redirect: "Employer Identification Number"},
   "elara effect": {name: "Elara Effect", redirect: "Elara Voss"},
@@ -17093,6 +17125,12 @@ const REDIRECTSTORAGE = {
   "glep plush": {name: "Glep plush", redirect: "Glep stuffed animal"},
   "glep plushie": {name: "Glep plushie", redirect: "Glep stuffed animal"},
   "globe trotters (fictional species)": {name: "Globe trotters (fictional species)", redirect: "Aliens ({{iBits & Bops}})"},
+  "glow egg yarn": {name: "Glow egg yarn", redirect: "Roe yarn"},
+  "glow in the dark yarn": {name: "Glow in the dark yarn", redirect: "Glow-in-the-dark yarn"},
+  "glow yarn": {name: "Glow yarn", redirect: "Glow-in-the-dark yarn"},
+  "glow yarn (artificial fly)": {name: "Glow yarn (artificial fly)", redirect: "Roe yarn"},
+  "glow yarn (lure)": {name: "Glow yarn (lure)", redirect: "Roe yarn"},
+  "glowing yarn": {name: "Glowing yarn", redirect: "Glow-in-the-dark yarn"},
   "glow worm": {name: "Glow worm", redirect: "Glowworm"},
   "glow-worm": {name: "Glow-worm", redirect: "Glowworm"},
   "gloworm": {name: "Gloworm", redirect: "Glo Worm"},
@@ -17440,6 +17478,9 @@ const REDIRECTSTORAGE = {
   "pitch-black maze": {name: "Pitch-black maze", redirect: "Dark maze"},
   "placeholder text": {name: "Placeholder text", redirect: "Filler text"},
   "planet card (balatro)": {name: "Planet Card ({{iBalatro}})", redirect: "Planet Cards ({{iBalatro}})"},
+  "plannerpku's 3d flow worm model": {name: "Plannerpku's 3D flow worm model", redirect: "Plannerpku's flow worm model"},
+  "plannerpku's flow worm 3d model": {name: "Plannerpku's flow worm 3D model", redirect: "Plannerpku's flow worm model"},
+  "plannerpku's flow worm blender model": {name: "Plannerpku's flow worm Blender model", redirect: "Plannerpku's flow worm model"},
   "plantae": {name: "Plantae", redirect: "Plant"},
   "plastanium": {name: "Plastanium", redirect: "Plastanium ({{iMindustry}})"},
   "plastanium compressor": {name: "Plastanium Compressor", redirect: "Plastanium Compressor ({{iMindustry}})"},
