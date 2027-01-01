@@ -129,6 +129,12 @@ const PAGESTORAGE = {
     date: "2024-07-27",
     creator: "Warm_Wooly",
   },
+  "2026-7": {
+    name: "2026-7",
+    content: `<<shortLate-2026 6-7 memeshort>><<img(src=cdn/squish 2026-7.gif(cap=[[Squish|Squish the Bug]] doing the 2026-7.<<ref(content=link|https://bsky.app/profile/caridescent.bsky.social/post/3n5ydyowiik2r(text=refCountref>>img>>{{b2026-7}} or {{b202(6)7}} is a [[meme|internet meme]] that occurred around the end of [[2026]] going into [[2027]] based around [[6-7]]. In spite of its popularity being most concentrated around [[2025]], 6-7 would reappear due to the [[digits|digit]] of the changing [[years|year]] being comprised of [[6]] and [[7]]. It most often appears in the form of "202" next to a [[person]] or [[character]] doing the 6-7 [[gesture]] with the 6 and 7. [[Apparel]], notably [[glasses]] and [[headbands|headband]], would also be sold or distributed, including [[3D print models|3D printing]].<<ref(content=link|https://www.printables.com/model/1990903-2026-7-glasses/collections(text=refCountref>><<ref(content=link|https://www.printables.com/model/1986164-new-years-2026-7-headband(text=refCountref>>`,
+    date: "2026-12-31",
+    creator: "Warm_Wooly",
+  },
   "21": {
     name: "21",
     content: `<<shortNatural number between 20 and 22short>>{{tFor the [[film]], see [[21 (film)]].}}&sp<<img(src=cdn/21.png(cap=The [[number]] 21.img>>{{b21}}, spoken as {{btwenty-one}}, is a [[natural number]] following [[20]] and preceding [[22]]. 21 can be [[divided|division]] by [[1]], [[3]], [[7]], and 21.`,
@@ -16718,6 +16724,7 @@ const REDIRECTSTORAGE = {
   "2-frame animation": {name: "2-frame animation", redirect: "Two-frame animation"},
   "20-sided dice": {name: "20-sided dice", redirect: "d20"},
   "20-sided die": {name: "20-sided die", redirect: "d20"},
+  "202(6)7": {name: "202(6)7", redirect: "2026-7"},
   "2011 jupiter incident": {name: "2011 Jupiter incident", redirect: "Jupiter 2011 incident"},
   "286 conspiracy theory": {name: "286 conspiracy theory", redirect: "Luigi Mangione and Breloom"},
   "3.14": {name: "3.14", redirect: "Pi"},
