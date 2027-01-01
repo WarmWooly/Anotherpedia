@@ -1,5 +1,5 @@
 // Warm_Wooly
-// 12/24/26 v1.304
+// 12/31/26 v1.305
 // Get constant variables from pages.js
 const PAGE = PAGESTORAGE
 const REDIRECT = REDIRECTSTORAGE
@@ -209,7 +209,7 @@ if (ANNO_PAGES.includes(URL_ID)) {
 
 // Define unwanted terms and recent pages to hide (unsafe)
 const UNWANTED_TERMS = ["gallery of", "(disambiguation)"];
-const RECENT_HIDDEN_PAGES = ["jellybean (muzzzzz)", "derfis.ch"]
+const RECENT_HIDDEN_PAGES = []
 
 // Function to remove content markers from page content
 function removeContentMarkers(content, marker) {
@@ -242,7 +242,7 @@ function seededRandom() {
 var randomIndex = Math.floor(seededRandom() * Object.keys(PAGE).length);
 
 // Set page of the day to its basic font name (i.e. 'anotherpedia')
-var pageoftheday = Object.keys(PAGE)[randomIndex];
+var pageoftheday = `new year's day`//Object.keys(PAGE)[randomIndex];
 
 // Adds page of the day text to the page of the day
 PAGE[pageoftheday].content = "{{b⭐ PAGE OF THE DAY! ⭐}}&sp" + PAGE[pageoftheday].content
