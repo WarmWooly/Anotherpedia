@@ -1,5 +1,5 @@
 // Warm_Wooly
-// 12/31/26 v1.861
+// 1/1/27 v1.862
 
 // Stores page data
 const PAGESTORAGE = {
@@ -5457,6 +5457,12 @@ As the population of Englishmen decreased in Ireland, Gaelic peasants took up jo
     name: "First Lite",
     content: `<<shortHunting apparel companyshort>><<img(src=cdn/firstlite.svg(cap=The [[logo]] for First Lite.img>>{{bFirst Lite}} is a [[company]] that produces [[hunting apparel]] owned by [[MeatEater]] since 2018. They make [[jackets|jacket]], [[shirts|shirt]], [[pants]], [[hats|hat]], [[socks|sock]], [[camping gear]], and more for [[hunting]] and for general [[outdoor|outdoors]] purposes.`,
     date: "2023-12-14",
+    creator: "Warm_Wooly",
+  },
+  "first meme of 2027???": {
+    name: "First Meme Of 2027???",
+    content: `<<img(src=cdn/first meme 2027.jpg(cap=The [[thumbnail]] of the video.img>>"{{bFirst Meme Of 2027???}}", also known by the [[phrase]] "{{bIs this the first meme of 2027?}}" is a [[meme|Internet meme]] posted by [[BolingBros]] to [[YouTube Shorts]] and [[TikTok]] on January 1, 2027.<<ref(content=link|https://www.youtube.com/shorts/w4x5tQ05m4c(text=refCountref>><<ref(content=link|https://www.tiktok.com/@bolingbros/video/7725655870167633166(text=refCountref>> It follows their previous entries of the [[first meme of 202X]] [[format|meme format]], with [[chikawaga]] and variations of it appearing in the video.<<hrTranscripthr>><<yt(src=https://www.youtube.com/embed/w4x5tQ05m4c(cap=The video on [[YouTube]].yt>>{{bDylan}}: Is this the first meme of 2027?&sp[{{iBordy, wearing a German costume, falls to the ground}}]&sp{{bDylan}}: Chikawaga. [{{iSlowed down}}] Chikawaga.&sp{{bBrody}}: Chikavagastein.&sp[{{iCJ is seen filming his stomach with phone, before looking up}}]&sp{{bCJ}}: Chunguswaga.`,
+    date: "2027-01-01",
     creator: "Warm_Wooly",
   },
   "first to 1/3/5/10 (laser fight)": {
@@ -17215,6 +17221,7 @@ const REDIRECTSTORAGE = {
   "indira priyadarshini gandhi": {name: "Indira Priyadarshini Gandhi", redirect: "Indira Gandhi"},
   "industrial belt (not lazy chainmail)": {name: "Industrial belt ({{iNot Lazy Chainmail}})", redirect: "Industrial belts ({{iNot Lazy Chainmail}})"},
   "inverted sorter": {name: "Inverted Sorter", redirect: "Inverted Sorter ({{iMindustry}})"},
+  "is this the first meme of 2027?": {name: "Is this the first meme of 2027?", redirect: "First Meme Of 2027???"},
   "iterated exponentiation": {name: "Iterated exponentiation", redirect: "Tetration"},
   "iwizard (term)": {name: "Iwizard (term)", redirect: "Dawizard"},
   "j (balatro)": {name: "J ({{iBalatro}})", redirect: "Jack ({{iBalatro}})"},
