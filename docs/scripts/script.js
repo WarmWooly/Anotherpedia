@@ -1,5 +1,5 @@
 // Warm_Wooly
-// 12/31/26 v1.305
+// 1/2/26 v1.306
 // Get constant variables from pages.js
 const PAGE = PAGESTORAGE
 const REDIRECT = REDIRECTSTORAGE
@@ -242,7 +242,7 @@ function seededRandom() {
 var randomIndex = Math.floor(seededRandom() * Object.keys(PAGE).length);
 
 // Set page of the day to its basic font name (i.e. 'anotherpedia')
-var pageoftheday = `new year's day`//Object.keys(PAGE)[randomIndex];
+var pageoftheday = Object.keys(PAGE)[randomIndex];
 
 // Adds page of the day text to the page of the day
 PAGE[pageoftheday].content = "{{b⭐ PAGE OF THE DAY! ⭐}}&sp" + PAGE[pageoftheday].content
